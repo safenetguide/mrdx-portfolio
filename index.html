@@ -29,6 +29,7 @@
   "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
   "areaServed": ["US", "GB", "AE", "SA", "EG"],
   "knowsLanguage": ["ar", "en"],
+  "sameAs": ["https://x.com/mur2d11"],
   "priceRange": "$$",
   "makesOffer": [
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "15-second AI video ad" } },
@@ -257,7 +258,8 @@
 
   /* contact */
   .contact-grid{display:grid;grid-template-columns:1fr;gap:12px}
-  @media (min-width:700px){ .contact-grid{grid-template-columns:repeat(3,1fr)} }
+  @media (min-width:620px){ .contact-grid{grid-template-columns:1fr 1fr} }
+  @media (min-width:1000px){ .contact-grid{grid-template-columns:repeat(4,1fr)} }
   .contact-card{
     background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
     padding:20px;text-decoration:none;display:block;transition:border-color .2s ease,transform .2s ease;
@@ -553,6 +555,10 @@
         <a class="contact-card" href="mailto:murdmo176@gmail.com?subject=Video%20project%20for%20MRDX">
           <div class="k">Email</div>
           <div class="v">murdmo176@gmail.com</div>
+        </a>
+        <a class="contact-card" href="https://x.com/mur2d11" target="_blank" rel="noopener">
+          <div class="k">X · Twitter</div>
+          <div class="v">@mur2d11</div>
         </a>
         <div class="contact-card">
           <div class="k">Based in</div>
