@@ -99,6 +99,23 @@
   .svc h3{font-size:15px;margin:8px 0 6px;font-weight:700}
   .svc p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.5}
 
+  /* pillars */
+  .pillars{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:760px){ .pillars{grid-template-columns:repeat(3,1fr)} }
+  .pillar{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .pillar h3{margin:0 0 12px;font-size:15px;letter-spacing:.02em}
+  .pillar ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+  .pillar li b{display:block;font-size:14px;margin-bottom:3px}
+  .pillar li span{display:block;color:var(--muted);font-size:13.5px;line-height:1.5}
+  .pillar.dev{margin-top:12px}
+  .dev-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:14px}
+  .dev-head h3{margin:0}
+  .dev-link{color:var(--blue);text-decoration:none;font-size:14px;white-space:nowrap}
+  .dev-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  @media (min-width:760px){ .dev-grid{grid-template-columns:1fr 1fr} }
+  .dev-grid b{display:block;font-size:14px;margin-bottom:3px}
+  .dev-grid span{display:block;color:var(--muted);font-size:13.5px;line-height:1.5}
+
   /* work */
   .work-group{margin-bottom:34px}
   .work-group:last-child{margin-bottom:0}
@@ -194,22 +211,49 @@
       <div><b>Short-form</b> · Reels, TikTok, Shorts</div>
       <div><b>Arabic</b> voice-over and captions</div>
       <div><b>Scripts</b> · English and Arabic</div>
+      <div><b>Development</b> · pages, scraping, automation</div>
     </div>
   </div>
 
   <section id="services">
     <div class="wrap">
       <h2>What we do</h2>
-      <p class="section-lede">Eight things we take on. Most projects start with one of the first four.</p>
-      <div class="services">
-        <div class="svc"><div class="n">01</div><h3>AI video ads, 15 seconds</h3><p>A finished vertical ad from your product page or brief: script, voice-over, edit and captions.</p></div>
-        <div class="svc"><div class="n">02</div><h3>Short-form editing</h3><p>Reels, TikTok and Shorts: hook, cuts, captions and sound, built for a phone screen.</p></div>
-        <div class="svc"><div class="n">03</div><h3>Arabic voice-over + captions</h3><p>Native Egyptian Arabic voice-over, with Arabic or English captions burned in.</p></div>
-        <div class="svc"><div class="n">04</div><h3>Scriptwriting</h3><p>Ad scripts and hooks in English and Arabic, written to land in fifteen seconds.</p></div>
-        <div class="svc"><div class="n">05</div><h3>Landing pages</h3><p>One-page sites for a product or an offer: fast, mobile-first, easy to read.</p></div>
-        <div class="svc"><div class="n">06</div><h3>Data scraping</h3><p>Structured data pulled from websites into a sheet or CSV you can work with.</p></div>
-        <div class="svc"><div class="n">07</div><h3>Workflow automation</h3><p>The repetitive steps in your day, connected so they run without you.</p></div>
-        <div class="svc"><div class="n">08</div><h3>AI support assistant</h3><p>A chat assistant that answers your customers from your own content.</p></div>
+      <p class="section-lede">Four practices under one roof: video, development, voice and writing. Same small studio, same people.</p>
+      <div class="pillars">
+        <div class="pillar">
+          <h3>Video</h3>
+          <ul>
+            <li><b>AI video ads, 15 seconds</b><span>A finished vertical ad from your product page or brief: script, voice-over, edit and captions.</span></li>
+            <li><b>Short-form editing</b><span>Reels, TikTok and Shorts: hook, cuts, captions and sound, built for a phone screen.</span></li>
+          </ul>
+        </div>
+        <div class="pillar">
+          <h3>Voice and captions</h3>
+          <ul>
+            <li><b>Arabic voice-over</b><span>Native Egyptian Arabic, recorded to the cut and timed to the edit.</span></li>
+            <li><b>Captions</b><span>Arabic or English, burned in and timed line by line.</span></li>
+          </ul>
+        </div>
+        <div class="pillar">
+          <h3>Writing</h3>
+          <ul>
+            <li><b>Ad scripts and hooks</b><span>Fifteen seconds of copy, written to land on the first line.</span></li>
+            <li><b>Page copy</b><span>Headlines and offer text that read on a phone, not in a brochure.</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pillar dev" id="development">
+        <div class="dev-head">
+          <h3>Development</h3>
+          <a class="dev-link" href="https://files.instinct.com/nzj34xx8783n-four-dev-services-built-and-proven">See the builds &rarr;</a>
+        </div>
+        <div class="dev-grid">
+          <div><b>Landing pages</b><span>One page for a product or an offer: fast, mobile-first, one clear next step.</span></div>
+          <div><b>Data scraping</b><span>The list you need out of a website, delivered as a clean file.</span></div>
+          <div><b>Workflow automation</b><span>The job somebody does by hand every day, done automatically and logged.</span></div>
+          <div><b>AI support assistant</b><span>Answers only from your own help docs, and says so when it does not know.</span></div>
+        </div>
       </div>
     </div>
   </section>
