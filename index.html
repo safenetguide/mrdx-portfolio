@@ -107,6 +107,7 @@
 
   .grid-vert{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
   @media (min-width:700px){ .grid-vert{grid-template-columns:repeat(3,1fr)} }
+  @media (max-width:699px){ .grid-vert.single{grid-template-columns:1fr} .grid-vert.single .card{max-width:340px} }
 
   .card{
     position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);
@@ -221,7 +222,7 @@
           <h3>15-second AI ad — MRDX</h3>
           <p>Script to final cut, made with AI. Vertical, captioned, sound on.</p>
         </div>
-        <div class="grid-vert">
+        <div class="grid-vert single">
           <button class="card vert" data-yt="KHzsWQ9tUu8" aria-label="Play the MRDX 15-second ad">
             <span class="frame">
               <img src="https://i.ytimg.com/vi/KHzsWQ9tUu8/oardefault.jpg" alt="Frame from the MRDX 15-second ad" loading="lazy" decoding="async">
