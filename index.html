@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MRDX — 15-second AI ads and short-form video editing</title>
+<meta name="description" content="MRDX is a small video studio in Alexandria, Egypt. We make 15-second AI video ads, edit short-form video for Reels, TikTok and Shorts, write scripts, and voice them in Arabic or English.">
+<link rel="icon" href="https://yt3.googleusercontent.com/KHwChyKHcuVytJUqHzOUQM8RBeauI20_YXianxcPtMHI4O0VpLv4XAdtoblQ6SHPM9Cc6yNOHQ=s48-c-k-c0x00ffffff-no-rj" sizes="32x32">
+<link rel="apple-touch-icon" href="https://yt3.googleusercontent.com/KHwChyKHcuVytJUqHzOUQM8RBeauI20_YXianxcPtMHI4O0VpLv4XAdtoblQ6SHPM9Cc6yNOHQ=s180-c-k-c0x00ffffff-no-rj">
+<meta property="og:title" content="MRDX — 15-second AI ads and short-form video editing">
+<meta property="og:description" content="AI video ads, short-form edits, Arabic voice-over and scripts. A small studio in Alexandria, Egypt.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yt3.googleusercontent.com/KHwChyKHcuVytJUqHzOUQM8RBeauI20_YXianxcPtMHI4O0VpLv4XAdtoblQ6SHPM9Cc6yNOHQ=s512-c-k-c0x00ffffff-no-rj">
+<meta name="theme-color" content="#0d0f13">
+<style>
+  :root{
+    --ink:#0d0f13;
+    --panel:#151a22;
+    --panel-2:#1b212b;
+    --line:#252c38;
+    --cream:#f2efe8;
+    --muted:#a3a7ae;
+    --blue:#5aa0e6;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--ink);
+    color:var(--cream);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 20px}
+
+  /* header */
+  header{
+    position:sticky;top:0;z-index:20;
+    background:rgba(13,15,19,.86);
+    backdrop-filter:saturate(140%) blur(12px);
+    -webkit-backdrop-filter:saturate(140%) blur(12px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;gap:12px;height:60px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .brand img{width:32px;height:32px;border-radius:8px}
+  .wordmark{font-weight:700;letter-spacing:.16em;font-size:15px}
+  .wordmark span{color:var(--blue)}
+  nav{margin-left:auto;display:flex;align-items:center;gap:18px}
+  nav a{color:var(--muted);text-decoration:none;font-size:14px}
+  nav a:hover{color:var(--cream)}
+  .nav-cta{
+    color:var(--ink)!important;background:var(--cream);
+    padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px;
+  }
+  @media (max-width:560px){ nav a.hide-sm{display:none} }
+
+  /* hero */
+  .hero{padding:56px 0 36px}
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:8px;
+    color:var(--muted);font-size:13px;letter-spacing:.08em;text-transform:uppercase;
+    border:1px solid var(--line);border-radius:999px;padding:6px 12px;
+  }
+  h1{
+    font-size:clamp(30px,7vw,52px);
+    line-height:1.08;letter-spacing:-.02em;
+    margin:20px 0 16px;font-weight:800;max-width:17ch;
+  }
+  .lede{color:var(--muted);font-size:clamp(16px,2.2vw,18px);max-width:56ch;margin:0 0 26px}
+  .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{
+    display:inline-flex;align-items:center;gap:9px;
+    padding:13px 20px;border-radius:999px;text-decoration:none;
+    font-weight:650;font-size:15px;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--cream);color:var(--ink)}
+  .btn-ghost{border-color:var(--line);color:var(--cream)}
+  .btn-ghost:hover{border-color:#3a4553}
+  .facts{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:26px;color:var(--muted);font-size:14px}
+  .facts b{color:var(--cream);font-weight:600}
+
+  /* sections */
+  section{padding:44px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(22px,3.6vw,30px);letter-spacing:-.015em;margin:0 0 8px;font-weight:750}
+  .section-lede{color:var(--muted);margin:0 0 26px;max-width:60ch;font-size:15px}
+
+  /* services */
+  .services{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:640px){ .services{grid-template-columns:1fr 1fr} }
+  @media (min-width:940px){ .services{grid-template-columns:repeat(4,1fr)} }
+  .svc{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+  .svc .n{color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.12em}
+  .svc h3{font-size:15px;margin:8px 0 6px;font-weight:700}
+  .svc p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.5}
+
+  /* work */
+  .work-group{margin-bottom:34px}
+  .work-group:last-child{margin-bottom:0}
+  .work-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin-bottom:14px}
+  .work-head h3{margin:0;font-size:17px;font-weight:700}
+  .work-head p{margin:0;color:var(--muted);font-size:14px}
+
+  .grid-vert{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+  @media (min-width:700px){ .grid-vert{grid-template-columns:repeat(3,1fr)} }
+
+  .card{
+    position:relative;display:block;width:100%;padding:0;border:1px solid var(--line);
+    background:var(--panel);border-radius:14px;overflow:hidden;cursor:pointer;color:inherit;
+    text-align:left;font:inherit;
+  }
+  .card:hover{border-color:#3a4553}
+  .card .frame{position:relative;background:#000}
+  .card.vert .frame{aspect-ratio:9/16}
+  .card.wide .frame{aspect-ratio:16/9}
+  .card .frame img{width:100%;height:100%;object-fit:cover}
+  .card .play{
+    position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+    background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(0,0,0,.35));
+  }
+  .card .play span{
+    width:56px;height:56px;border-radius:50%;background:rgba(242,239,232,.94);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .card .play svg{width:20px;height:20px;margin-left:3px;fill:#0d0f13}
+  .card .cap{padding:10px 12px;font-size:13px;color:var(--muted);line-height:1.4}
+  .card iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  .links{display:grid;grid-template-columns:1fr;gap:12px;margin-top:12px}
+  @media (min-width:700px){ .links{grid-template-columns:1fr 1fr} }
+  .linkcard{
+    display:flex;align-items:center;justify-content:space-between;gap:14px;
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;text-decoration:none;
+  }
+  .linkcard:hover{border-color:#3a4553}
+  .linkcard b{display:block;font-size:15px}
+  .linkcard small{color:var(--muted);font-size:13px}
+  .linkcard .arrow{color:var(--blue);font-size:20px;line-height:1}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:700px){ .contact-grid{grid-template-columns:repeat(3,1fr)} }
+  .contact-card{
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+    padding:18px;text-decoration:none;display:block;
+  }
+  .contact-card:hover{border-color:#3a4553}
+  .contact-card .k{color:var(--muted);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+  .contact-card .v{margin-top:6px;font-weight:650;font-size:16px;word-break:break-word}
+
+  footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--muted);font-size:13px}
+  footer .row{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="MRDX home">
+      <img src="https://yt3.googleusercontent.com/KHwChyKHcuVytJUqHzOUQM8RBeauI20_YXianxcPtMHI4O0VpLv4XAdtoblQ6SHPM9Cc6yNOHQ=s176-c-k-c0x00ffffff-no-rj" alt="MRDX logo" width="32" height="32">
+      <span class="wordmark">MRD<span>X</span></span>
+    </a>
+    <nav>
+      <a href="#work" class="hide-sm">Work</a>
+      <a href="#services" class="hide-sm">Services</a>
+      <a class="nav-cta" href="https://wa.me/201008182118">WhatsApp</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap hero">
+    <span class="eyebrow">MRDX · Video studio · Alexandria, Egypt</span>
+    <h1>Fifteen-second ads, and short-form edits that hold attention.</h1>
+    <p class="lede">We make AI-built ad videos, cut short-form content for Reels, TikTok and Shorts, write the scripts, and voice them in Arabic or English. One small studio, fast turns, no agency layers.</p>
+    <div class="actions">
+      <a class="btn btn-primary" href="https://wa.me/201008182118">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.5-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.3.1-.4l.4-.5.2-.4v-.4l-.7-1.6c-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4 0-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.5 3.9 3.4 2 .8 2.4.7 2.8.6.5 0 1.4-.6 1.6-1.1.2-.6.2-1 .1-1.1 0-.1-.2-.2-.4-.3Z"/></svg>
+        Message on WhatsApp
+      </a>
+      <a class="btn btn-ghost" href="#work">See the work</a>
+    </div>
+    <div class="facts">
+      <div><b>AI video ads</b> · 15 seconds</div>
+      <div><b>Short-form</b> · Reels, TikTok, Shorts</div>
+      <div><b>Arabic</b> voice-over and captions</div>
+      <div><b>Scripts</b> · English and Arabic</div>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="section-lede">Eight things we take on. Most projects start with one of the first four.</p>
+      <div class="services">
+        <div class="svc"><div class="n">01</div><h3>AI video ads, 15 seconds</h3><p>A finished vertical ad from your product page or brief: script, voice-over, edit and captions.</p></div>
+        <div class="svc"><div class="n">02</div><h3>Short-form editing</h3><p>Reels, TikTok and Shorts: hook, cuts, captions and sound, built for a phone screen.</p></div>
+        <div class="svc"><div class="n">03</div><h3>Arabic voice-over + captions</h3><p>Native Egyptian Arabic voice-over, with Arabic or English captions burned in.</p></div>
+        <div class="svc"><div class="n">04</div><h3>Scriptwriting</h3><p>Ad scripts and hooks in English and Arabic, written to land in fifteen seconds.</p></div>
+        <div class="svc"><div class="n">05</div><h3>Landing pages</h3><p>One-page sites for a product or an offer: fast, mobile-first, easy to read.</p></div>
+        <div class="svc"><div class="n">06</div><h3>Data scraping</h3><p>Structured data pulled from websites into a sheet or CSV you can work with.</p></div>
+        <div class="svc"><div class="n">07</div><h3>Workflow automation</h3><p>The repetitive steps in your day, connected so they run without you.</p></div>
+        <div class="svc"><div class="n">08</div><h3>AI support assistant</h3><p>A chat assistant that answers your customers from your own content.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Work</h2>
+      <p class="section-lede">Recent work from the channels we run and the campaigns we cut for.</p>
+
+      <div class="work-group">
+        <div class="work-head">
+          <h3>15-second AI ad — MRDX</h3>
+          <p>Script to final cut, made with AI. Vertical, captioned, sound on.</p>
+        </div>
+        <div class="grid-vert">
+          <button class="card vert" data-yt="KHzsWQ9tUu8" aria-label="Play the MRDX 15-second ad">
+            <span class="frame">
+              <img src="https://i.ytimg.com/vi/KHzsWQ9tUu8/oardefault.jpg" alt="Frame from the MRDX 15-second ad" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">MRDX · 15s ad</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="work-group">
+        <div class="work-head">
+          <h3>Short-form edits — Boxabl campaign</h3>
+          <p>Clips cut for the Boxabl campaign on Content Rewards. Footage licensed for the campaign.</p>
+        </div>
+        <div class="grid-vert">
+          <button class="card vert" data-yt="kR9aaFPj3DU" aria-label="Play: A full tour of the $50,000 foldable house">
+            <span class="frame">
+              <img src="https://i.ytimg.com/vi/kR9aaFPj3DU/oardefault.jpg" alt="Frame from a Boxabl campaign clip" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">A full tour of the $50,000 foldable house</span>
+          </button>
+          <button class="card vert" data-yt="siNlSi4vgpw" aria-label="Play: This $50,000 house arrives already finished">
+            <span class="frame">
+              <img src="https://i.ytimg.com/vi/siNlSi4vgpw/oardefault.jpg" alt="Frame from a Boxabl campaign clip" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">This $50,000 house arrives already finished</span>
+          </button>
+          <button class="card vert" data-yt="VQZGi2aERXM" aria-label="Play: The whole house arrives on one truck">
+            <span class="frame">
+              <img src="https://i.ytimg.com/vi/VQZGi2aERXM/oardefault.jpg" alt="Frame from a Boxabl campaign clip" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">The whole house arrives on one truck</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="work-group">
+        <div class="work-head">
+          <h3>Bracketed — a US finance channel</h3>
+          <p>We write, cut and publish it: one long video a day plus Shorts cut from it.</p>
+        </div>
+        <div class="grid-vert">
+          <button class="card vert" data-yt="pcZ1-krupp0" aria-label="Play: $25,500 divided by 26">
+            <span class="frame">
+              <img src="https://i.ytimg.com/vi/pcZ1-krupp0/oardefault.jpg" alt="Frame from a Bracketed Short" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">Short · $25,500 ÷ 26 = $38.46</span>
+          </button>
+        </div>
+        <div class="links">
+          <button class="card wide" data-yt="x0jql_tPAag" aria-label="Play: The 2027 401(k) limit went up">
+            <span class="frame">
+              <img src="https://i.ytimg.com/vi/x0jql_tPAag/maxresdefault.jpg" alt="Frame from a Bracketed long-form video" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">Long-form · The 2027 401(k) limit went up. Here's what to actually change.</span>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Start a project</h2>
+      <p class="section-lede">Send the product or the brief and we will tell you what a fifteen-second cut would look like.</p>
+      <div class="contact-grid">
+        <a class="contact-card" href="https://wa.me/201008182118">
+          <div class="k">WhatsApp</div>
+          <div class="v">+20 100 818 2118</div>
+        </a>
+        <a class="contact-card" href="mailto:murdmo176@gmail.com">
+          <div class="k">Email</div>
+          <div class="v">murdmo176@gmail.com</div>
+        </a>
+        <div class="contact-card">
+          <div class="k">Based in</div>
+          <div class="v">Alexandria, Egypt</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap row">
+    <span>MRDX · Video and AI ads · Alexandria, Egypt</span>
+    <span>© 2026 MRDX</span>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('.card[data-yt]').forEach(function(card){
+    card.addEventListener('click', function(){
+      var id = card.getAttribute('data-yt');
+      var frame = card.querySelector('.frame');
+      var iframe = document.createElement('iframe');
+      iframe.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&playsinline=1&modestbranding=1';
+      iframe.title = card.getAttribute('aria-label') || 'Video';
+      iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      iframe.allowFullscreen = true;
+      iframe.loading = 'lazy';
+      frame.innerHTML = '';
+      frame.appendChild(iframe);
+    }, {once:true});
+  });
+</script>
+</body>
+</html>
