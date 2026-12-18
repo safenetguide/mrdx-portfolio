@@ -264,6 +264,17 @@
   .card .cap{display:block;padding:11px 13px;font-size:13px;color:var(--muted);line-height:1.45}
   .card iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
+  /* Local work samples */
+  .sample-grid{align-items:start}
+  .sample-card{margin:0;cursor:default}
+  .sample-card:hover{transform:none;border-color:var(--line)}
+  .sample-card .frame video{
+    position:absolute;inset:0;display:block;width:100%;height:100%;
+    background:#000;object-fit:cover;cursor:pointer;
+  }
+  .sample-card.wide{grid-column:span 2}
+  @media (min-width:700px){ .sample-card.wide{grid-column:auto} }
+
   /* work extras */
   .work-head .tag{
     display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);
@@ -540,6 +551,61 @@
       <p class="kicker">Work</p>
       <h2>Recent work</h2>
       <p class="section-lede">Video, code and writing from the same small studio. Tap a video to play it here.</p>
+
+      <div class="work-group reveal" id="work-samples">
+        <div class="work-head">
+          <h3>Work samples</h3>
+          <span class="tag">Video and motion</span>
+          <p>Short samples in automotive visuals, brand identity, data visualization and interface motion.</p>
+        </div>
+        <div class="grid-vert sample-grid">
+        <figure class="card vert sample-card">
+          <div class="frame">
+            <video class="work-sample-video" controls muted playsinline preload="none" poster="assets/work-samples/drift.jpg" aria-label="Automotive cinematic edit, 15 seconds" width="720" height="1280">
+              <source src="assets/work-samples/drift.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+          </div>
+          <figcaption class="cap">Automotive cinematic edit · 15 seconds</figcaption>
+        </figure>
+        <figure class="card vert sample-card">
+          <div class="frame">
+            <video class="work-sample-video" controls muted playsinline preload="none" poster="assets/work-samples/mrdx-brand.jpg" aria-label="MRDX brand identity spot, 30 seconds" width="720" height="1280">
+              <source src="assets/work-samples/mrdx-brand.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+          </div>
+          <figcaption class="cap">MRDX brand identity spot · 30 seconds</figcaption>
+        </figure>
+        <figure class="card vert sample-card">
+          <div class="frame">
+            <video class="work-sample-video" controls muted playsinline preload="none" poster="assets/work-samples/globe-data.jpg" aria-label="Data visualization and motion graphics, 50 seconds" width="720" height="1280">
+              <source src="assets/work-samples/globe-data.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+          </div>
+          <figcaption class="cap">Data visualization and motion graphics · 50 seconds</figcaption>
+        </figure>
+        <figure class="card wide sample-card">
+          <div class="frame">
+            <video class="work-sample-video" controls muted playsinline preload="none" poster="assets/work-samples/wheel.jpg" aria-label="Automotive detail edit, 5 seconds" width="720" height="404">
+              <source src="assets/work-samples/wheel.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+          </div>
+          <figcaption class="cap">Automotive detail edit · 5 seconds</figcaption>
+        </figure>
+        <figure class="card wide sample-card">
+          <div class="frame">
+            <video class="work-sample-video" controls muted playsinline preload="none" poster="assets/work-samples/dashboard.jpg" aria-label="Dashboard interface motion, 30 seconds" width="720" height="406">
+              <source src="assets/work-samples/dashboard.mp4" type="video/mp4">
+              Your browser cannot play this video.
+            </video>
+          </div>
+          <figcaption class="cap">Dashboard interface motion · 30 seconds</figcaption>
+        </figure>
+        </div>
+      </div>
 
       <div class="work-group reveal">
         <div class="work-head">
@@ -826,6 +892,16 @@
       }
     }, {once:true});
   });
+
+  // Keep the five local work-sample videos to one active player.
+  (function(){
+    var videos = document.querySelectorAll('.work-sample-video');
+    videos.forEach(function(video){
+      video.addEventListener('play', function(){
+        videos.forEach(function(other){ if (other !== video) other.pause(); });
+      });
+    });
+  })();
 
   // scroll reveal
   (function(){
