@@ -251,6 +251,33 @@
   .card .cap{display:block;padding:11px 13px;font-size:13px;color:var(--muted);line-height:1.45}
   .card iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
+  /* work extras */
+  .work-head .tag{
+    display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--blue);
+    border:1px solid rgba(90,160,230,.35);border-radius:999px;padding:2px 9px;background:rgba(90,160,230,.08);
+  }
+  .card .cap b{color:var(--cream);font-weight:650}
+  .card.static{cursor:default}
+  .card.static:hover{transform:none;border-color:var(--line)}
+  .card.static:hover .frame img{transform:none}
+  .grid-pair{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:760px){ .grid-pair{grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:16px;align-items:start} }
+  .grid-shots{display:grid;grid-template-columns:1fr;gap:12px}
+  @media (min-width:700px){ .grid-shots{grid-template-columns:repeat(3,1fr)} }
+  .card.shot .frame{aspect-ratio:16/10;background:#0f131a}
+  .card.shot .frame img{object-fit:contain;object-position:center top}
+  .work-note{
+    display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;
+    background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;
+  }
+  .work-note b{font-size:15.5px}
+  .work-note p{margin:5px 0 0;color:var(--muted);font-size:13.5px;max-width:64ch}
+  .work-note a{color:var(--blue);text-decoration:none;font-size:14px;white-space:nowrap}
+  .work-note a:hover{text-decoration:underline}
+  .work-cta{margin-top:26px;color:var(--muted);font-size:14px}
+  .work-cta a{color:var(--blue);text-decoration:none}
+  .work-cta a:hover{text-decoration:underline}
+
   /* faq */
   .faq{display:grid;gap:10px;max-width:760px}
   details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:0}
@@ -331,7 +358,7 @@
       <div>
         <span class="pill"><span class="dot" aria-hidden="true"></span>Taking new projects · first cut in 48 hours</span>
         <h1>Fifteen-second ads, and short-form edits that <em>hold attention</em>.</h1>
-        <p class="lede">We make AI-built ad videos, cut short-form content for Reels, TikTok and Shorts, design the graphics, build the pages, write the copy, and ship the app. Ten services, one small studio, fast turns, no agency layers.</p>
+        <p class="lede">We make AI-built ad videos, cut short-form content for Reels, TikTok and Shorts, design the graphics, build the pages, write the copy, and ship the app. Thirteen services, one small studio, fast turns, no agency layers.</p>
         <p class="byline">Run by Murad Zaytoun · Alexandria, Egypt · working on US hours</p>
         <div class="actions">
           <a class="btn btn-primary" href="https://wa.me/201008182118">
@@ -488,17 +515,18 @@
     <div class="wrap">
       <p class="kicker">Work</p>
       <h2>Recent work</h2>
-      <p class="section-lede">Clips from the channels we run and the campaigns we cut for. Tap any card to play it here.</p>
+      <p class="section-lede">Video, code and writing from the same small studio. Tap a video to play it here.</p>
 
       <div class="work-group reveal">
         <div class="work-head">
           <h3>15-second AI ad — MRDX</h3>
+          <span class="tag">AI video ads</span>
           <p>Script to final cut, made with AI. Vertical, captioned, sound on.</p>
         </div>
         <div class="grid-vert single">
           <button class="card vert" data-yt="KHzsWQ9tUu8" aria-label="Play the MRDX 15-second ad">
             <span class="frame">
-              <img src="https://i.ytimg.com/vi/KHzsWQ9tUu8/oardefault.jpg" alt="Frame from the MRDX 15-second ad" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/KHzsWQ9tUu8/oardefault.jpg" alt="Play the MRDX 15-second ad" loading="lazy" decoding="async">
               <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
             </span>
             <span class="cap">MRDX · 15s ad</span>
@@ -509,26 +537,27 @@
       <div class="work-group reveal">
         <div class="work-head">
           <h3>Short-form edits — Boxabl campaign</h3>
+          <span class="tag">Video editing</span>
           <p>Clips cut for the Boxabl campaign on Content Rewards. Footage licensed for the campaign.</p>
         </div>
         <div class="grid-vert">
           <button class="card vert" data-yt="kR9aaFPj3DU" aria-label="Play: A full tour of the $50,000 foldable house">
             <span class="frame">
-              <img src="https://i.ytimg.com/vi/kR9aaFPj3DU/oardefault.jpg" alt="Frame from a Boxabl campaign clip" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/kR9aaFPj3DU/oardefault.jpg" alt="Play: A full tour of the $50,000 foldable house" loading="lazy" decoding="async">
               <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
             </span>
             <span class="cap">A full tour of the $50,000 foldable house</span>
           </button>
           <button class="card vert" data-yt="siNlSi4vgpw" aria-label="Play: This $50,000 house arrives already finished">
             <span class="frame">
-              <img src="https://i.ytimg.com/vi/siNlSi4vgpw/oardefault.jpg" alt="Frame from a Boxabl campaign clip" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/siNlSi4vgpw/oardefault.jpg" alt="Play: This $50,000 house arrives already finished" loading="lazy" decoding="async">
               <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
             </span>
             <span class="cap">This $50,000 house arrives already finished</span>
           </button>
           <button class="card vert" data-yt="VQZGi2aERXM" aria-label="Play: The whole house arrives on one truck">
             <span class="frame">
-              <img src="https://i.ytimg.com/vi/VQZGi2aERXM/oardefault.jpg" alt="Frame from a Boxabl campaign clip" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/VQZGi2aERXM/oardefault.jpg" alt="Play: The whole house arrives on one truck" loading="lazy" decoding="async">
               <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
             </span>
             <span class="cap">The whole house arrives on one truck</span>
@@ -539,21 +568,20 @@
       <div class="work-group reveal">
         <div class="work-head">
           <h3>Bracketed — a US finance channel</h3>
+          <span class="tag">Channel we run</span>
           <p>We write, cut and publish it: one long video a day plus Shorts cut from it.</p>
         </div>
-        <div class="grid-vert">
+        <div class="grid-pair">
           <button class="card vert" data-yt="pcZ1-krupp0" aria-label="Play: $25,500 divided by 26">
             <span class="frame">
-              <img src="https://i.ytimg.com/vi/pcZ1-krupp0/oardefault.jpg" alt="Frame from a Bracketed Short" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/pcZ1-krupp0/oardefault.jpg" alt="Play: $25,500 divided by 26" loading="lazy" decoding="async">
               <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
             </span>
             <span class="cap">Short · $25,500 ÷ 26 = $38.46</span>
           </button>
-        </div>
-        <div class="grid-vert" style="grid-template-columns:1fr;margin-top:12px">
           <button class="card wide" data-yt="x0jql_tPAag" aria-label="Play: The 2027 401(k) limit went up">
             <span class="frame">
-              <img src="https://i.ytimg.com/vi/x0jql_tPAag/sddefault.jpg" alt="Frame from a Bracketed long-form video" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/x0jql_tPAag/sddefault.jpg" alt="Play: The 2027 401(k) limit went up" loading="lazy" decoding="async">
               <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
             </span>
             <span class="cap">Long-form · The 2027 401(k) limit went up. Here's what to actually change.</span>
@@ -561,6 +589,94 @@
         </div>
       </div>
 
+      <div class="work-group reveal">
+        <div class="work-head">
+          <h3>Sample ads — three of 35 made</h3>
+          <span class="tag">AI video ads</span>
+          <p>Made from a brand's public product page, not commissioned. The same fifteen seconds your product would get.</p>
+        </div>
+        <div class="grid-vert">
+          <a class="card vert" href="https://thesafenetguide.com/ads/antler/" target="_blank" rel="noopener">
+            <span class="frame">
+              <img src="https://thesafenetguide.com/ads/antler/poster.jpg" alt="Poster frame from a sample ad for the Antler Chew Bundle" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">Antler Naturals · Antler Chew Bundle</span>
+          </a>
+          <a class="card vert" href="https://thesafenetguide.com/ads/pawsco/" target="_blank" rel="noopener">
+            <span class="frame">
+              <img src="https://thesafenetguide.com/ads/pawsco/poster.jpg" alt="Poster frame from a sample ad for Pawsco Bison Lung Bites" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">Pawsco · Bison Lung Bites</span>
+          </a>
+          <a class="card vert" href="https://thesafenetguide.com/ads/fedbynature/" target="_blank" rel="noopener">
+            <span class="frame">
+              <img src="https://thesafenetguide.com/ads/fedbynature/poster.jpg" alt="Poster frame from a sample ad for Fed By Nature sliced beef liver treats" loading="lazy" decoding="async">
+              <span class="play"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span></span>
+            </span>
+            <span class="cap">Fed By Nature · Sliced Beef Liver</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="work-group reveal">
+        <div class="work-head">
+          <h3>WordPress plugins — three, built and shipped</h3>
+          <span class="tag">Programming</span>
+          <p>Small plugins that do one job, documented in English and sold on Codester from $19.</p>
+        </div>
+        <div class="grid-shots">
+          <a class="card shot" href="https://thesafenetguide.com/plugins/simple-invoices-wp.html" target="_blank" rel="noopener">
+            <span class="frame">
+              <img src="https://thesafenetguide.com/plugins/1-invoice-list.png" alt="The invoice list screen of Simple Invoices WP" loading="lazy" decoding="async">
+            </span>
+            <span class="cap"><b>Simple Invoices WP</b> — numbered invoices, emailed to the client, printable. $29 on Codester.</span>
+          </a>
+          <a class="card shot" href="https://thesafenetguide.com/plugins/simple-quotes-wp.html" target="_blank" rel="noopener">
+            <span class="frame">
+              <img src="https://thesafenetguide.com/plugins/4-sqwp-shot-list.png" alt="The quote list screen of Simple Quotes WP" loading="lazy" decoding="async">
+            </span>
+            <span class="cap"><b>Simple Quotes WP</b> — quotes the client accepts or declines online. $29 on Codester.</span>
+          </a>
+          <a class="card shot" href="https://thesafenetguide.com/plugins/simple-cookie-consent-wp.html" target="_blank" rel="noopener">
+            <span class="frame">
+              <img src="https://thesafenetguide.com/plugins/7-sccwp-shot-banner.png" alt="The cookie banner of Simple Cookie Consent WP on a site" loading="lazy" decoding="async">
+            </span>
+            <span class="cap"><b>Simple Cookie Consent WP</b> — categories, script blocking and a consent log. $19 on Codester.</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="work-group reveal">
+        <div class="work-head">
+          <h3>Discord bot — verification and tickets</h3>
+          <span class="tag">Programming</span>
+        </div>
+        <div class="work-note">
+          <div>
+            <b>A bot for paid Discord servers</b>
+            <p>New members verify before they see the server, and support runs on tickets instead of DMs. Installed on your server with your own roles and rules. Live as a service on Khamsat from $100, plus hosting.</p>
+          </div>
+          <a href="https://khamsat.com/user/murad_zaytoun/services" target="_blank" rel="noopener">See it on Khamsat →</a>
+        </div>
+      </div>
+
+      <div class="work-group reveal">
+        <div class="work-head">
+          <h3>SafeNet Guide — an English site we built and run</h3>
+          <span class="tag">English content</span>
+        </div>
+        <div class="work-note">
+          <div>
+            <b>Sixty-plus guides, written and published</b>
+            <p>Plain-English online-safety guides for a US audience: researched, written, illustrated, set up in Search Console and linked to the affiliate programs that pay for it.</p>
+          </div>
+          <a href="https://thesafenetguide.com/" target="_blank" rel="noopener">Read the site →</a>
+        </div>
+      </div>
+
+      <p class="work-cta">Scripts, design files and the plugin source are available on request. <a href="#contact">Start a project →</a></p>
     </div>
   </section>
 
