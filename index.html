@@ -46,6 +46,19 @@
     { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Mobile app builds" } }
   ]
 }
+
+  // facebook page totals: sum the cards so adding or removing one keeps the line right
+  (function(){
+    var cards = document.querySelectorAll('.page-stat[data-followers]');
+    if (!cards.length) return;
+    var total = 0;
+    cards.forEach(function(c){ total += Number(c.getAttribute('data-followers')) || 0; });
+    var words = ['zero','one','two','three','four','five','six','seven','eight','nine','ten'];
+    var t = document.getElementById('page-total');
+    var n = document.getElementById('page-count');
+    if (t) t.textContent = (total / 1000000).toFixed(1).replace(/\.0$/, '') + ' million';
+    if (n) n.textContent = words[cards.length] || String(cards.length);
+  })();
 </script>
 <style>
   :root{
@@ -277,6 +290,17 @@
   .work-cta{margin-top:26px;color:var(--muted);font-size:14px}
   .work-cta a{color:var(--blue);text-decoration:none}
   .work-cta a:hover{text-decoration:underline}
+
+  /* facebook pages */
+  .pages-lede{color:var(--muted);font-size:14.5px;margin:0 0 16px;max-width:64ch}
+  .pages-lede b{color:var(--cream);font-weight:700}
+  .page-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  @media (min-width:640px){ .page-grid{grid-template-columns:repeat(3,1fr)} }
+  @media (min-width:980px){ .page-grid{grid-template-columns:repeat(5,1fr)} }
+  .page-stat{background:linear-gradient(180deg,var(--panel),var(--ink-2));border:1px solid var(--line);border-radius:14px;padding:16px 15px}
+  .page-stat b{display:block;font-size:13.5px;font-weight:650;line-height:1.3}
+  .page-stat span{display:block;margin-top:8px;font-size:23px;font-weight:800;letter-spacing:-.02em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .page-stat i{display:block;font-style:normal;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:2px}
 
   /* faq */
   .faq{display:grid;gap:10px;max-width:760px}
@@ -586,6 +610,28 @@
             </span>
             <span class="cap">Long-form · The 2027 401(k) limit went up. Here's what to actually change.</span>
           </button>
+        </div>
+      </div>
+
+      <div class="work-group reveal">
+        <div class="work-head">
+          <h3>Sponsored posts and Facebook page management</h3>
+          <span class="tag">Social media</span>
+        </div>
+        <p class="pages-lede"><b id="page-total">27.5 million</b> followers across <span id="page-count">five</span> pages we hold admin on.</p>
+        <div class="page-grid">
+          <div class="page-stat" data-followers="7600000"><b>Guffaw Memes</b><span>7.6M</span><i>followers</i></div>
+          <div class="page-stat" data-followers="6900000"><b>Noorshana</b><span>6.9M</span><i>followers</i></div>
+          <div class="page-stat" data-followers="4500000"><b>NOTES</b><span>4.5M</span><i>followers</i></div>
+          <div class="page-stat" data-followers="4400000"><b>Ci</b><span>4.4M</span><i>followers</i></div>
+          <div class="page-stat" data-followers="4100000"><b>Prestige</b><span>4.1M</span><i>followers</i></div>
+          <div class="page-stat" data-followers="4200000"><b>Nerve</b><span>4.2M</span><i>followers</i></div>
+        </div>
+        <div class="work-note">
+          <div>
+            <b>What we do on them</b>
+            <p>Sponsored posts: a paid post on one of these pages, written in the page's own voice and published from the page. Page management: the content plan, the posting and the replies, run month to month.</p>
+          </div>
         </div>
       </div>
 
