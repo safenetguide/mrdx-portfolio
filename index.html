@@ -271,7 +271,8 @@
     .demos{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin-inline:0;padding-inline:0}
     .demo-card{flex:none}
     .contact-grid{grid-template-columns:1.1fr .9fr}
-    .work-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .work-grid{display:flex;justify-content:center;gap:clamp(12px,2vw,20px);overflow:visible;margin-inline:0;padding-inline:0}
+    .work-grid .vcard{flex:none;height:72vh;width:auto}
     .more-grid{grid-template-columns:repeat(3,1fr)}
   }
   @media (prefers-reduced-motion:reduce){
