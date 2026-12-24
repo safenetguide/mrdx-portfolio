@@ -271,7 +271,7 @@
     .demos{display:grid;grid-template-columns:repeat(3,1fr);overflow:visible;margin-inline:0;padding-inline:0}
     .demo-card{flex:none}
     .contact-grid{grid-template-columns:1.1fr .9fr}
-    .work-grid{grid-template-columns:repeat(3,1fr)}
+    .work-grid{grid-template-columns:repeat(2,minmax(0,320px))}
     .more-grid{grid-template-columns:repeat(3,1fr)}
   }
   @media (prefers-reduced-motion:reduce){
@@ -344,12 +344,6 @@
       </div>
 
       <div class="work-grid">
-        <div class="vcard" data-vcard>
-          <video class="lazyvid" playsinline preload="none" poster="assets/work-samples/hero-15s.jpg" width="720" height="1280" data-src="assets/work-samples/hero-15s.mp4"></video>
-          <div class="playbadge" aria-hidden="true"></div>
-          <div class="cap"><b data-en="15-second vertical ad" data-ar="إعلان رأسي ١٥ ثانية">15-second vertical ad</b><span data-en="15s" data-ar="١٥ ثانية">15s</span></div>
-        </div>
-
         <div class="vcard" data-vcard>
           <video class="lazyvid" playsinline preload="none" poster="assets/work-samples/drift.jpg" width="720" height="1280" data-src="assets/work-samples/drift.mp4"></video>
           <div class="playbadge" aria-hidden="true"></div>
